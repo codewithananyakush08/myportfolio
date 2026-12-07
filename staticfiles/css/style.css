@@ -207,7 +207,7 @@ body.light-theme .text-white:not(.btn) {
   color: #ffffff;
   font-size: 0.95rem;
   font-family: monospace;
-  background-image: url("../images/sari.jpeg");
+  background-image: url("../images/schooldress.jpeg");
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
@@ -800,7 +800,7 @@ background-repeat: no-repeat;
   font-family: monospace;
   object-fit: cover;
   border: 2px solid rgba(99, 102, 241, 0.5);
-  background-image: url("../images/sari.jpeg");
+  background-image: url("../images/schooldress.jpeg");
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
